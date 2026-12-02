@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "ENV_DP700",
+    "description": "Environnement"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "40291d3d-8f4e-bdf0-4fee-557d183ad118"
+  }
+}
